@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "Pedro Carreño",
+  "license": "MIT",
+  "date": "December 2026",
+  "abstract": "Developer-tool UI layout, control selection, and audit rules for non-linear creative workspaces. Covers macro workspace splits, immediate/intermediate/broad context heuristics, dense panel controls, windowed-first responsiveness, and chrome/scrollbar polish.",
+  "source": {
+    "title": "Devs in mind: how to design interfaces for developer tools",
+    "authors": ["Anton Lovchikov", "Travis Turner"],
+    "organization": "Evil Martians",
+    "url": "https://evilmartians.com/chronicles/devs-in-mind-how-to-design-interfaces-for-developer-tools"
+  },
+  "references": [
+    "https://evilmartians.com/chronicles/devs-in-mind-how-to-design-interfaces-for-developer-tools"
+  ]
+}
