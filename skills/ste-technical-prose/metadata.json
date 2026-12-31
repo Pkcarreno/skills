@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "author": "Pedro Carreño",
+  "license": "MIT",
+  "date": "December 2026",
+  "abstract": "Engineering adaptation of ASD-STE100 Simplified Technical English for written technical prose. Separates in-code operational text (strict mode) from end-user documentation and UI copy (flavored mode), with fact-preservation guards and a non-destructive review mode.",
+  "source": {
+    "title": "ASD-STE100 Simplified Technical English (Issue 9)",
+    "organization": "Aerospace, Security and Defence Industries Association of Europe (ASD)",
+    "url": "https://asd-ste100.org"
+  },
+  "inspiredBy": {
+    "title": "asd-ste100",
+    "author": "Vusal Ismayilov (woosal1337)",
+    "url": "https://github.com/woosal1337/blog/tree/main/videos/ep01-the-cure-for-ai-slop/asd-ste100"
+  },
+  "references": [
+    "https://asd-ste100.org",
+    "https://github.com/woosal1337/blog/tree/main/videos/ep01-the-cure-for-ai-slop/asd-ste100"
+  ]
+}
